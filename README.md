@@ -1,3 +1,8 @@
+## 🔗 Live Demo & Repository
+
+- 🌐 **Live Demo:** https://tool-lending-library-alpha.vercel.app/
+- 💻 **GitHub Repository:** https://github.com/wsmkhan2580/tool-lending-library
+
 # 🛠️ Tool Lending Library
 
 A production-ready **MERN stack** application for managing a community tool lending library. Users can browse, add, edit, and remove tools available for borrowing — built with clean architecture, strong validation, security hardening, and an accessible, responsive UI.
